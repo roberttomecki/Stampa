@@ -1,0 +1,5859 @@
+{
+  "Imports": [
+    {
+      "Flags": 0,
+      "Name": "gsfwk63.dll",
+      "NumberOfEntries": 80,
+      "ImportList": [
+        {
+          "Hint": 543,
+          "Ordinal": 543,
+          "Name": "??1TLlistaTBOperacions@@UEAA@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 302,
+          "Ordinal": 302,
+          "Name": "??0TLlistaTBOperacions@@QEAA@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 538,
+          "Ordinal": 538,
+          "Name": "??1TItemTBOperacions@@UEAA@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 291,
+          "Ordinal": 291,
+          "Name": "??0TItemTBOperacions@@QEAA@IIPEAUCRuntimeClass@@PEAVTLlistaTBOperacions@@PEAUHICON__@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2926,
+          "Ordinal": 2926,
+          "Name": "?OnCmdMsg@CCiberVista@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3445,
+          "Ordinal": 3445,
+          "Name": "?PreTranslateMessage@CCiberVista@@MEAAHPEAUtagMSG@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3439,
+          "Ordinal": 3439,
+          "Name": "?PostNcDestroy@CCiberVista@@MEAAXXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2985,
+          "Ordinal": 2985,
+          "Name": "?OnDraw@CCiberVista@@MEAAXPEAVCDC@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 999,
+          "Ordinal": 999,
+          "Name": "?AfegirOperacio@TLlistaTBOperacions@@QEAAHPEAVTItemTBOperacions@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4888,
+          "Ordinal": 4888,
+          "Name": "?testPuntObjecte@CCiberVista@@UEBAHVTPunt@@NPEBVTObjecte@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1586,
+          "Ordinal": 1586,
+          "Name": "?GetAtribut@CCiberVista@@UEBAPEAVTAtribut@@PEAK@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3609,
+          "Ordinal": 3609,
+          "Name": "?SetAtribut@CCiberVista@@UEAAHPEAVTAtribut@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4802,
+          "Ordinal": 4802,
+          "Name": "?onDraw@CCiberVista@@MEAAHPEAVTRDC@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4803,
+          "Ordinal": 4803,
+          "Name": "?onEraseBkgnd@CCiberVista@@MEAAHPEAVTRDC@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4382,
+          "Ordinal": 4382,
+          "Name": "?dibuixarObjecteRB@CCiberVista@@UEAAHPEAVTRDC@@PEAVTObjecte@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4429,
+          "Ordinal": 4429,
+          "Name": "?doneOEM@CCiberMDIFrm@@MEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3884,
+          "Ordinal": 3884,
+          "Name": "?TestModePreview@CCiberVista@@UEBAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2170,
+          "Ordinal": 2170,
+          "Name": "?GetPrintArea@CCiberVista@@UEBAHAEAVTRectangle@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3454,
+          "Ordinal": 3454,
+          "Name": "?PrintObj@CCiberVista@@UEAAHPEAVTRDC@@PEAVTObjecte@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1579,
+          "Ordinal": 1579,
+          "Name": "?GetAreaScroll@CCiberVista@@UEBA?AVTRectangle@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3048,
+          "Ordinal": 3048,
+          "Name": "?OnIniciAccio@CCiberVista@@MEAAHPEBVTAccio@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3030,
+          "Ordinal": 3030,
+          "Name": "?OnFinalAccio@CCiberVista@@MEAAHPEBVTAccio@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3122,
+          "Ordinal": 3122,
+          "Name": "?OnLButtonDownRegleH@CCiberVista@@UEAAHIVCPoint@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3123,
+          "Ordinal": 3123,
+          "Name": "?OnLButtonDownRegleV@CCiberVista@@UEAAHIVCPoint@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3121,
+          "Ordinal": 3121,
+          "Name": "?OnLButtonDownGuia@CCiberVista@@UEAAHHIVCPoint@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3210,
+          "Ordinal": 3210,
+          "Name": "?OnRButtonDownGuia@CCiberVista@@UEAAHHIVCPoint@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1638,
+          "Ordinal": 1638,
+          "Name": "?GetContextMenu@CCiberVista@@UEAAHVCPoint@@IAEAVCMenu@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3841,
+          "Ordinal": 3841,
+          "Name": "?SetTitle@CCiberDocument@@UEAAXPEB_W@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3749,
+          "Ordinal": 3749,
+          "Name": "?SetModifiedFlag@CCiberDocument@@UEAAXH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3568,
+          "Ordinal": 3568,
+          "Name": "?SaveModified@CCiberDocument@@UEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3283,
+          "Ordinal": 3283,
+          "Name": "?OnTimerDoc@CCiberDocument@@UEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1314,
+          "Ordinal": 1314,
+          "Name": "?DoGuardar@CCiberDocument@@UEAAHPEBVCMTParamsGuardar@@HPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1661,
+          "Ordinal": 1661,
+          "Name": "?GetDades@CCiberDocument@@UEBAPEAVTBlocOpcions@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3657,
+          "Ordinal": 3657,
+          "Name": "?SetDades@CCiberDocument@@UEAAHPEAVTBlocOpcions@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4584,
+          "Ordinal": 4584,
+          "Name": "?initOEM@CCiberMDIFrm@@MEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4857,
+          "Ordinal": 4857,
+          "Name": "?resetToolbar@CCiberMDIFrm@@MEAAHI@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2114,
+          "Ordinal": 2114,
+          "Name": "?GetOnlyOnePage@CCiberDocument@@UEBAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1315,
+          "Ordinal": 1315,
+          "Name": "?DoImportarProtocol@CCiberDocument@@UEAAHPEB_W@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3659,
+          "Ordinal": 3659,
+          "Name": "?SetDadesPaginacio@CCiberDocument@@UEAAHAEBVPARAMETRESPAGINACIODOC@@K@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1693,
+          "Ordinal": 1693,
+          "Name": "?GetDocument@CCiberMDIFrm@@UEBAPEAVCCiberDocument@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2616,
+          "Ordinal": 2616,
+          "Name": "?GetVista@CCiberMDIFrm@@UEBAPEAVCCiberVista@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3245,
+          "Ordinal": 3245,
+          "Name": "?OnSetPreviewMode@CCiberMDIFrm@@UEAAXHPEAUCPrintPreviewState@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2212,
+          "Ordinal": 2212,
+          "Name": "?GetRTTI@TItemTBOperacions@@UEBAPEAVCCiberRTTI@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2216,
+          "Ordinal": 2216,
+          "Name": "?GetRTTI@TLlistaTBOperacions@@UEBAPEAVCCiberRTTI@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4366,
+          "Ordinal": 4366,
+          "Name": "?crearToolbar@CCiberMDIFrm@@MEAAHAEAVCBCGPToolBar@@III@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2615,
+          "Ordinal": 2615,
+          "Name": "?GetVista@CCiberMDIChildFrm@@UEBAPEAVCCiberVista@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2407,
+          "Ordinal": 2407,
+          "Name": "?GetTBO@CCiberVista@@UEBAPEAVCTBOperacions@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1578,
+          "Ordinal": 1578,
+          "Name": "?GetAreaScroll@CCiberDocument@@UEBA?AVTRectangle@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4845,
+          "Ordinal": 4845,
+          "Name": "?recalcDepsObjs@CCiberDocument@@UEAAHHI_JPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4844,
+          "Ordinal": 4844,
+          "Name": "?recalcDepsObj@CCiberDocument@@UEAAHKI_JPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1585,
+          "Ordinal": 1585,
+          "Name": "?GetAtribut@CCiberDocument@@UEBAPEAVTAtribut@@PEAK@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3608,
+          "Ordinal": 3608,
+          "Name": "?SetAtribut@CCiberDocument@@UEAAHPEAVTAtribut@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1164,
+          "Ordinal": 1164,
+          "Name": "?CrearNouAtribut@CCiberDocument@@UEBAPEAVTAtribut@@PEBVTColor@@PEBVCCiberRTTI@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3671,
+          "Ordinal": 3671,
+          "Name": "?SetDriver@CCiberDocument@@UEAAXPEAVTDriver@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3646,
+          "Ordinal": 3646,
+          "Name": "?SetConfigDriver@CCiberDocument@@UEAAXPEAVTConfigDriver@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3843,
+          "Ordinal": 3843,
+          "Name": "?SetTreball@CCiberDocument@@UEAAXPEAVTTreball@@H@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3775,
+          "Ordinal": 3775,
+          "Name": "?SetOpcionsDriver@CCiberDocument@@UEAAXPEAVTOpcionsDriver@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4397,
+          "Ordinal": 4397,
+          "Name": "?doEditCopy@CCiberDocument@@UEAAHPEAVCWnd@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4398,
+          "Ordinal": 4398,
+          "Name": "?doEditPaste@CCiberDocument@@UEAAHPEAVCWnd@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4396,
+          "Ordinal": 4396,
+          "Name": "?doEditBorrar@CCiberDocument@@UEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1115,
+          "Ordinal": 1115,
+          "Name": "?CntSel@TLlistaObjSelecc@@QEBAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4577,
+          "Ordinal": 4577,
+          "Name": "?initHelp@CCiberWinApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3883,
+          "Ordinal": 3883,
+          "Name": "?TestFitxer@CCiberMultiDocTemplate@@UEBAHPEB_W@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4003,
+          "Ordinal": 4003,
+          "Name": "?WinHelpInternal@CCiberWinApp@@UEAAX_KI@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1167,
+          "Ordinal": 1167,
+          "Name": "?CrearNouDocument@CCiberWinApp@@UEAAPEAVCMTDocument@@PEAVCMTDadesInitDocument@@PEAUCRuntimeClass@@G@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4928,
+          "Ordinal": 4928,
+          "Name": "?updateTextLlicencia@CCiberWinApp@@MEAAXXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3870,
+          "Ordinal": 3870,
+          "Name": "?TeOpcioActiva@CCiberWinApp@@UEBAHH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3894,
+          "Ordinal": 3894,
+          "Name": "?TestProteccio@CCiberWinApp@@UEAAHI@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1267,
+          "Ordinal": 1267,
+          "Name": "?DoAbout@CCiberWinApp@@UEAAXXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4572,
+          "Ordinal": 4572,
+          "Name": "?initDlgAbout@CCiberWinApp@@MEBAHPEAVCCiberAboutDlg@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4198,
+          "Ordinal": 4198,
+          "Name": "?afegirDriver@CCiberWinApp@@MEAAHPEB_W0HH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4898,
+          "Ordinal": 4898,
+          "Name": "?treureDriver@CCiberWinApp@@MEAAHPEB_WH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3079,
+          "Ordinal": 3079,
+          "Name": "?OnInitMenuPopup@CCiberWinApp@@UEAAXPEAVCMenu@@HH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 954,
+          "Ordinal": 954,
+          "Name": "?AddOvr@CCiberSplash@@SAHPEB_W0HHKH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 951,
+          "Ordinal": 951,
+          "Name": "?AddDocTemplate@CCiberWinApp@@QEAAXPEAVCDocTemplate@@@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4600,
+          "Ordinal": 4600,
+          "Name": "?initSplash@CCiberWinApp@@MEAAHXZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3483,
+          "Ordinal": 3483,
+          "Name": "?RecalcLayout@CCiberMDIChildFrm@@UEAAXH@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 959,
+          "Ordinal": 959,
+          "Name": "?AdjustDockingLayout@CCiberMDIChildFrm@@UEAAXPEAX@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1692,
+          "Ordinal": 1692,
+          "Name": "?GetDocument@CCiberMDIChildFrm@@UEBAPEAVCCiberDocument@@XZ",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4383,
+          "Ordinal": 4383,
+          "Name": "?dibuixarSeleccioObj@CCiberVista@@UEAAHPEAVTRDC@@PEBVTObjecte@@I@Z",
+          "ModuleName": "gsfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "gsmtfwk63.dll",
+      "NumberOfEntries": 32,
+      "ImportList": [
+        {
+          "Hint": 393,
+          "Ordinal": 393,
+          "Name": "?OnLockDocument@CMTView@@MEAAHH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 477,
+          "Ordinal": 477,
+          "Name": "?SetPathName@CMTDocument@@UEAAXPEB_WH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 219,
+          "Ordinal": 219,
+          "Name": "?GetEstatIE@CMTView@@UEBAHAEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@AEAN@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 444,
+          "Ordinal": 444,
+          "Name": "?ReleaseIE@CMTView@@UEAAXPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 236,
+          "Ordinal": 236,
+          "Name": "?GetIE@CMTView@@UEAAPEAVTIndicadorEstat@@XZ",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 421,
+          "Ordinal": 421,
+          "Name": "?OnUnlockDocument@CMTView@@MEAAHH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 362,
+          "Ordinal": 362,
+          "Name": "?OnCmdMsg@CMTDocument@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 145,
+          "Ordinal": 145,
+          "Name": "?CanCloseFrame@CMTDocument@@UEAAHPEAVCFrameWnd@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 489,
+          "Ordinal": 489,
+          "Name": "?UpdateFrameCounts@CMTDocument@@UEAAXXZ",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 178,
+          "Ordinal": 178,
+          "Name": "?Done@CMTDocument@@UEAAHH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 526,
+          "Ordinal": 526,
+          "Name": "?autoguardar@CMTDocument@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 161,
+          "Ordinal": 161,
+          "Name": "?DlgImportar@CMTDocument@@UEAAPEAVCMTParamsImportar@@XZ",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 160,
+          "Ordinal": 160,
+          "Name": "?DlgGuardar@CMTDocument@@UEAAPEAVCMTParamsGuardar@@PEB_WH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 170,
+          "Ordinal": 170,
+          "Name": "?DoImportar@CMTDocument@@UEAAXPEBVCMTParamsImportar@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 337,
+          "Ordinal": 337,
+          "Name": "?Importar@CMTDocument@@UEAAHPEB_WPEAVCMTFiltre@@PEBVCMTParamsDlgFitxer@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 172,
+          "Ordinal": 172,
+          "Name": "?DoImportarMT@CMTDocument@@UEAAHPEAVCMTParamsImportar@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 171,
+          "Ordinal": 171,
+          "Name": "?DoImportarDragDrop@CMTDocument@@UEAAHPEAUHDROP__@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 159,
+          "Ordinal": 159,
+          "Name": "?DlgExportar@CMTDocument@@UEAAPEAVCMTParamsExportar@@PEB_W00@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 168,
+          "Ordinal": 168,
+          "Name": "?DoExportar@CMTDocument@@UEAAHPEBVCMTParamsExportar@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 348,
+          "Ordinal": 348,
+          "Name": "?IsLocked@CMTDocument@@QEBAHH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 260,
+          "Ordinal": 260,
+          "Name": "?GetNextDoc@CMTMultiDocTemplate@@UEBAPEAVCMTDocument@@AEAPEAU__POSITION@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 119,
+          "Ordinal": 119,
+          "Name": "?AddDocument@CMTMultiDocTemplate@@UEAAXPEAVCDocument@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 454,
+          "Ordinal": 454,
+          "Name": "?RemoveDocument@CMTMultiDocTemplate@@UEAAXPEAVCDocument@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 436,
+          "Ordinal": 436,
+          "Name": "?OpenDocumentFile@CMTMultiDocTemplate@@UEAAPEAVCDocument@@PEB_WH@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 437,
+          "Ordinal": 437,
+          "Name": "?OpenDocumentFile@CMTWinApp@@UEAAPEAVCDocument@@PEB_W@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 237,
+          "Ordinal": 237,
+          "Name": "?GetIE@CMTWinApp@@UEAAPEAVTIndicadorEstat@@H@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 445,
+          "Ordinal": 445,
+          "Name": "?ReleaseIE@CMTWinApp@@UEAAXPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 196,
+          "Ordinal": 196,
+          "Name": "?GetActiveView@CMTWinApp@@UEBAPEAVCView@@PEAUCRuntimeClass@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 195,
+          "Ordinal": 195,
+          "Name": "?GetActiveDocument@CMTWinApp@@UEBAPEAVCDocument@@PEAUCRuntimeClass@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 357,
+          "Ordinal": 357,
+          "Name": "?Obrir@CMTWinApp@@UEAAPEAVCMTDocument@@PEB_WPEAVCMTFiltre@@PEBVCMTParamsDlgFitxer@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 147,
+          "Ordinal": 147,
+          "Name": "?CancelarIE@CMTView@@UEAAHXZ",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 176,
+          "Ordinal": 176,
+          "Name": "?DoRecuperaFitxersTemporals@CMTWinApp@@UEAAHPEAVTIndicadorEstat@@H@Z",
+          "ModuleName": "gsmtfwk63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "cpfwkrap80.dll",
+      "NumberOfEntries": 5,
+      "ImportList": [
+        {
+          "Hint": 133,
+          "Ordinal": 133,
+          "Name": "?Init@CPluginRapport@@UEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwkrap80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 23,
+          "Ordinal": 23,
+          "Name": "??1CPluginRapport@@UEAA@XZ",
+          "ModuleName": "cpfwkrap80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 107,
+          "Ordinal": 107,
+          "Name": "?GetRuntimeClass@CPluginRapport@@UEBAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwkrap80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 80,
+          "Ordinal": 80,
+          "Name": "?GetClassDoc@CPluginRapport@@UEBAPEAUCRuntimeClass@@I@Z",
+          "ModuleName": "cpfwkrap80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4,
+          "Ordinal": 4,
+          "Name": "??0CPluginRapport@@QEAA@PEAVCCPrintApp@@@Z",
+          "ModuleName": "cpfwkrap80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "cpfwksep80.dll",
+      "NumberOfEntries": 5,
+      "ImportList": [
+        {
+          "Hint": 30,
+          "Ordinal": 30,
+          "Name": "?GetClassDoc@CPluginSep@@UEBAPEAUCRuntimeClass@@I@Z",
+          "ModuleName": "cpfwksep80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 54,
+          "Ordinal": 54,
+          "Name": "?Init@CPluginSep@@UEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwksep80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4,
+          "Ordinal": 4,
+          "Name": "??0CPluginSep@@QEAA@PEAVCCPrintApp@@@Z",
+          "ModuleName": "cpfwksep80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 39,
+          "Ordinal": 39,
+          "Name": "?GetRuntimeClass@CPluginSep@@UEBAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwksep80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11,
+          "Ordinal": 11,
+          "Name": "??1CPluginSep@@UEAA@XZ",
+          "ModuleName": "cpfwksep80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "cpfwk80.dll",
+      "NumberOfEntries": 119,
+      "ImportList": [
+        {
+          "Hint": 749,
+          "Ordinal": 749,
+          "Name": "?GetThisClass@CSubDlgObjRipWhite@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 746,
+          "Ordinal": 746,
+          "Name": "?GetThisClass@CSubDlgObjRipPunch@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 731,
+          "Ordinal": 731,
+          "Name": "?GetThisClass@CSolapaCPrintAvancat@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 733,
+          "Ordinal": 733,
+          "Name": "?GetThisClass@CSolapaCPrintPagina@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 737,
+          "Ordinal": 737,
+          "Name": "?GetThisClass@CSolapaDocTall@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 629,
+          "Ordinal": 629,
+          "Name": "?GetRuntimeClass@CCPrintDocTemplate@@UEBAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1003,
+          "Ordinal": 1003,
+          "Name": "?OnDrawMenuLogo@CCPrintMDIFrm@@UEAAXPEAVCDC@@PEAVCBCGPPopupMenu@@AEBVCRect@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1215,
+          "Ordinal": 1215,
+          "Name": "?OnShowPopupMenu@CCPrintMDIFrm@@UEAAHPEAVCBCGPPopupMenu@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 740,
+          "Ordinal": 740,
+          "Name": "?GetThisClass@CSolapaRegistres@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 747,
+          "Ordinal": 747,
+          "Name": "?GetThisClass@CSubDlgObjRipSEP@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 742,
+          "Ordinal": 742,
+          "Name": "?GetThisClass@CSubDlgObjRipAlpha@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 741,
+          "Ordinal": 741,
+          "Name": "?GetThisClass@CSubDlgObjRipAjustos@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 748,
+          "Ordinal": 748,
+          "Name": "?GetThisClass@CSubDlgObjRipTall@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 745,
+          "Ordinal": 745,
+          "Name": "?GetThisClass@CSubDlgObjRipPerfils@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 743,
+          "Ordinal": 743,
+          "Name": "?GetThisClass@CSubDlgObjRipInformacio@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 763,
+          "Ordinal": 763,
+          "Name": "?GetThisMessageMap@CCPrintMDIFrm@@KAPEBUAFX_MSGMAP@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 735,
+          "Ordinal": 735,
+          "Name": "?GetThisClass@CSolapaColorsEspecials@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 112,
+          "Ordinal": 112,
+          "Name": "??1CCPrintMDIFrm@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1343,
+          "Ordinal": 1343,
+          "Name": "?PreCreateWindow@CCPrintMDIFrm@@UEAAHAEAUtagCREATESTRUCTW@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 744,
+          "Ordinal": 744,
+          "Name": "?GetThisClass@CSubDlgObjRipPDF@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 738,
+          "Ordinal": 738,
+          "Name": "?GetThisClass@CSolapaMuntatge@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1743,
+          "Ordinal": 1743,
+          "Name": "?initTBCfg@CCPrintMDIFrm@@MEAAHPEAVCTBCfgCPrint@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1638,
+          "Ordinal": 1638,
+          "Name": "?dockarBarres@CCPrintMDIFrm@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1610,
+          "Ordinal": 1610,
+          "Name": "?crearBarres@CCPrintMDIFrm@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 704,
+          "Ordinal": 704,
+          "Name": "?GetThisClass@CCPrintMDIFrm@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9,
+          "Ordinal": 9,
+          "Name": "??0CCPrintMDIFrm@@QEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 328,
+          "Ordinal": 328,
+          "Name": "?Crear@CTBCfgCPrint@@QEAAHPEAVCFrameWnd@@IPEAVTLlistaTBOperacions@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1404,
+          "Ordinal": 1404,
+          "Name": "?TeTall@CCPrintApp@@QEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 319,
+          "Ordinal": 319,
+          "Name": "?AfxGetCPrintApp@@YAPEAVCCPrintApp@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1089,
+          "Ordinal": 1089,
+          "Name": "?OnInitialUpdate@CCPrintView@@UEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1240,
+          "Ordinal": 1240,
+          "Name": "?OnUpdate@CCPrintView@@UEAAXPEAVCView@@_JPEAVCObject@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 845,
+          "Ordinal": 845,
+          "Name": "?ObtenirEinaInicial@CCPrintView@@UEAAPEAVTEina@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1347,
+          "Ordinal": 1347,
+          "Name": "?RedibuixarObjectes@CCPrintView@@UEAAHPEAVTRDC@@H@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1692,
+          "Ordinal": 1692,
+          "Name": "?handleOnEinaPunter@CCPrintView@@MEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1693,
+          "Ordinal": 1693,
+          "Name": "?handleOnUpdateEinaPunter@CCPrintView@@MEAAXPEAVCCmdUI@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 979,
+          "Ordinal": 979,
+          "Name": "?OnCreate@CCPrintMDIFrm@@IEAAHPEAUtagCREATESTRUCTW@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 764,
+          "Ordinal": 764,
+          "Name": "?GetThisMessageMap@CCPrintView@@KAPEBUAFX_MSGMAP@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 113,
+          "Ordinal": 113,
+          "Name": "??1CCPrintView@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 705,
+          "Ordinal": 705,
+          "Name": "?GetThisClass@CCPrintView@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10,
+          "Ordinal": 10,
+          "Name": "??0CCPrintView@@IEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 358,
+          "Ordinal": 358,
+          "Name": "?DeleteContents@CCPrintDoc@@UEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 457,
+          "Ordinal": 457,
+          "Name": "?DoSave@CCPrintDoc@@UEAAHPEB_WH@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 821,
+          "Ordinal": 821,
+          "Name": "?Init@CCPrintDoc@@UEAAHPEAVCMTDadesInitDocument@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1360,
+          "Ordinal": 1360,
+          "Name": "?SaveDefaultGuies@CCPrintDoc@@UEBAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 836,
+          "Ordinal": 836,
+          "Name": "?LoadDefaultGuies@CCPrintDoc@@UEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1361,
+          "Ordinal": 1361,
+          "Name": "?SaveGuies@CCPrintDoc@@UEBAHPEB_WPEBVTLlista@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 837,
+          "Ordinal": 837,
+          "Name": "?LoadGuies@CCPrintDoc@@UEAAHPEB_WPEAVTLlista@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 359,
+          "Ordinal": 359,
+          "Name": "?DeletePreset@CCPrintDoc@@UEAAHPEB_W@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 464,
+          "Ordinal": 464,
+          "Name": "?EnumPresetsGuies@CCPrintDoc@@UEAAHP6AHPEB_W_J@Z1@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1616,
+          "Ordinal": 1616,
+          "Name": "?doAccio@CCPrintDoc@@UEAAHPEAVTAccio@@PEAVCCiberVista@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1783,
+          "Ordinal": 1783,
+          "Name": "?undoAccio@CCPrintDoc@@UEAAHPEAVTAccio@@PEAVCCiberVista@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1784,
+          "Ordinal": 1784,
+          "Name": "?undoMultiple@CCPrintDoc@@UEAAHHPEAVCCiberVista@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 389,
+          "Ordinal": 389,
+          "Name": "?DoCanviarDriver@CCPrintDoc@@UEAAHPEB_W@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1626,
+          "Ordinal": 1626,
+          "Name": "?doImprimir@CCPrintDoc@@MEAAHHHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1629,
+          "Ordinal": 1629,
+          "Name": "?doProcessarTreball@CCPrintDoc@@MEAAHPEAVTConfigDriverRip@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1621,
+          "Ordinal": 1621,
+          "Name": "?doEnviarTreball@CCPrintDoc@@MEAAHPEAVTConfigDriverRip@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1635,
+          "Ordinal": 1635,
+          "Name": "?doTallar@CCPrintDoc@@MEAAHPEAVTConfigDriverTall@@HHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1711,
+          "Ordinal": 1711,
+          "Name": "?initHandlers@CCPrintDoc@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1702,
+          "Ordinal": 1702,
+          "Name": "?initCfgDriver@CCPrintDoc@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1422,
+          "Ordinal": 1422,
+          "Name": "?UpdateEstatSeleccio@CCPrintDoc@@UEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1777,
+          "Ordinal": 1777,
+          "Name": "?resetEstatSeleccio@CCPrintDoc@@MEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1791,
+          "Ordinal": 1791,
+          "Name": "?updateEstatSeleccioObj@CCPrintDoc@@MEAAXPEBVTObjecteRip@@H@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1780,
+          "Ordinal": 1780,
+          "Name": "?setOrientacioSel@CCPrintDoc@@MEAAHAEAVPARAMETRESORIENTACIOOBJ@@K@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1421,
+          "Ordinal": 1421,
+          "Name": "?Update@CSolapaCPrintMidesPos@@SAXPEBVCCPrintDoc@@PEAVCCmdUI@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 736,
+          "Ordinal": 736,
+          "Name": "?GetThisClass@CSolapaCrop@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 761,
+          "Ordinal": 761,
+          "Name": "?GetThisMessageMap@CCPrintDoc@@KAPEBUAFX_MSGMAP@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 108,
+          "Ordinal": 108,
+          "Name": "??1CCPrintDoc@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 333,
+          "Ordinal": 333,
+          "Name": "?CreateNewDocument@CCPrintDocTemplate@@UEAAPEAVCCPrintDoc@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 842,
+          "Ordinal": 842,
+          "Name": "?NeededDriverFlags@CCPrintDocTemplate@@UEBAGXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 459,
+          "Ordinal": 459,
+          "Name": "?Done@CPluginCPrint@@UEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 626,
+          "Ordinal": 626,
+          "Name": "?GetRuntimeClass@CCPrintApp@@UEBAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 468,
+          "Ordinal": 468,
+          "Name": "?ExitInstance@CCPrintApp@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1359,
+          "Ordinal": 1359,
+          "Name": "?SaveAllModified@CCPrintApp@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1721,
+          "Ordinal": 1721,
+          "Name": "?initRegistryKey@CCPrintApp@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 472,
+          "Ordinal": 472,
+          "Name": "?FentCalculs@CCPrintApp@@UEBAHH@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 365,
+          "Ordinal": 365,
+          "Name": "?DlgObrir@CCPrintApp@@UEAAPEAVCMTParamsObrir@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 451,
+          "Ordinal": 451,
+          "Name": "?DoObrir@CCPrintApp@@UEAAHPEAVCMTParamsObrir@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 329,
+          "Ordinal": 329,
+          "Name": "?CrearNouDocumentTempl@CCPrintApp@@MEAAPEAVCMTDocument@@PEAVCMTDadesInitDocument@@PEAVCDocTemplate@@G@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1703,
+          "Ordinal": 1703,
+          "Name": "?initCmdLine@CCPrintApp@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1718,
+          "Ordinal": 1718,
+          "Name": "?initOEM@CCPrintApp@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 512,
+          "Ordinal": 512,
+          "Name": "?GetDrvManager@CCPrintApp@@UEBAPEAVCDrvManager@@H@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1708,
+          "Ordinal": 1708,
+          "Name": "?initDrivers@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1705,
+          "Ordinal": 1705,
+          "Name": "?initCrashRpt@CCPrintApp@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 838,
+          "Ordinal": 838,
+          "Name": "?LoadSettings@CCPrintApp@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1362,
+          "Ordinal": 1362,
+          "Name": "?SaveSettings@CCPrintApp@@UEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1713,
+          "Ordinal": 1713,
+          "Name": "?initJobManager@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1640,
+          "Ordinal": 1640,
+          "Name": "?doneJobManager@CCPrintApp@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1642,
+          "Ordinal": 1642,
+          "Name": "?donePlugins@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1252,
+          "Ordinal": 1252,
+          "Name": "?OnUpdateCfgHotFolders@CCPrintApp@@MEAAXPEAVCCmdUI@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 917,
+          "Ordinal": 917,
+          "Name": "?OnCfgHotFolders@CCPrintApp@@MEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 110,
+          "Ordinal": 110,
+          "Name": "??1CCPrintDocTemplate@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7,
+          "Ordinal": 7,
+          "Name": "??0CCPrintDocTemplate@@QEAA@IPEAUCRuntimeClass@@00IG@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 760,
+          "Ordinal": 760,
+          "Name": "?GetThisMessageMap@CCPrintApp@@KAPEBUAFX_MSGMAP@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1538,
+          "Ordinal": 1538,
+          "Name": "?addPlugin@CCPrintApp@@IEAAHPEAVCPluginCPrint@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1719,
+          "Ordinal": 1719,
+          "Name": "?initPlugins@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1397,
+          "Ordinal": 1397,
+          "Name": "?TeDTG@CCPrintApp@@QEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1403,
+          "Ordinal": 1403,
+          "Name": "?TeSeparacions@CCPrintApp@@QEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1401,
+          "Ordinal": 1401,
+          "Name": "?TeRapport@CCPrintApp@@QEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1395,
+          "Ordinal": 1395,
+          "Name": "?TeColor@CCPrintApp@@QEBAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1720,
+          "Ordinal": 1720,
+          "Name": "?initProteccio@CCPrintApp@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1709,
+          "Ordinal": 1709,
+          "Name": "?initFiltres@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1707,
+          "Ordinal": 1707,
+          "Name": "?initDocTemplates@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1747,
+          "Ordinal": 1747,
+          "Name": "?initWorkSpace@CCPrintApp@@MEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 826,
+          "Ordinal": 826,
+          "Name": "?InitInstance@CCPrintApp@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 107,
+          "Ordinal": 107,
+          "Name": "??1CCPrintApp@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4,
+          "Ordinal": 4,
+          "Name": "??0CCPrintApp@@QEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 313,
+          "Ordinal": 313,
+          "Name": "?ActivateFrame@CCPrintMDIChildFrm@@MEAAXH@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 981,
+          "Ordinal": 981,
+          "Name": "?OnCreateClient@CCPrintMDIChildFrm@@MEAAHPEAUtagCREATESTRUCTW@@PEAUCCreateContext@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1539,
+          "Ordinal": 1539,
+          "Name": "?adjustClientArea@CCPrintMDIChildFrm@@MEAAXXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 762,
+          "Ordinal": 762,
+          "Name": "?GetThisMessageMap@CCPrintMDIChildFrm@@KAPEBUAFX_MSGMAP@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 111,
+          "Ordinal": 111,
+          "Name": "??1CCPrintMDIChildFrm@@UEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1342,
+          "Ordinal": 1342,
+          "Name": "?PreCreateWindow@CCPrintMDIChildFrm@@UEAAHAEAUtagCREATESTRUCTW@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 703,
+          "Ordinal": 703,
+          "Name": "?GetThisClass@CCPrintMDIChildFrm@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8,
+          "Ordinal": 8,
+          "Name": "??0CCPrintMDIChildFrm@@QEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1135,
+          "Ordinal": 1135,
+          "Name": "?OnNewDocument@CCPrintDoc@@UEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1710,
+          "Ordinal": 1710,
+          "Name": "?initFiltres@CCPrintDoc@@MEAAHXZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 700,
+          "Ordinal": 700,
+          "Name": "?GetThisClass@CCPrintDoc@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5,
+          "Ordinal": 5,
+          "Name": "??0CCPrintDoc@@IEAA@XZ",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1742,
+          "Ordinal": 1742,
+          "Name": "?initSmartTBO@CCPrintMDIFrm@@MEAAHPEAVCSmartTBOperacions@@@Z",
+          "ModuleName": "cpfwk80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "cprip80.dll",
+      "NumberOfEntries": 26,
+      "ImportList": [
+        {
+          "Hint": 1054,
+          "Ordinal": 1054,
+          "Name": "?GetAreaNesting@CDocumentRip@@UEBA?AVTRectangle@@H@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2334,
+          "Ordinal": 2334,
+          "Name": "?OnPrepareDC@CVistaRip@@MEAAXPEAVCDC@@PEAUCPrintInfo@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2335,
+          "Ordinal": 2335,
+          "Name": "?OnPreparePrinting@CVistaRip@@MEAAHPEAUCPrintInfo@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2060,
+          "Ordinal": 2060,
+          "Name": "?OnBeginPrinting@CVistaRip@@MEAAXPEAVCDC@@PEAUCPrintInfo@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2336,
+          "Ordinal": 2336,
+          "Name": "?OnPrint@CVistaRip@@MEAAXPEAVCDC@@PEAUCPrintInfo@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2187,
+          "Ordinal": 2187,
+          "Name": "?OnEndPrinting@CVistaRip@@MEAAXPEAVCDC@@PEAUCPrintInfo@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3304,
+          "Ordinal": 3304,
+          "Name": "?dibuixarObjecte@CVistaRip@@UEAAHPEAVTRDC@@PEAVTObjecte@@PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1398,
+          "Ordinal": 1398,
+          "Name": "?GetModeDibuix@CVistaRip@@UEBAIXZ",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2337,
+          "Ordinal": 2337,
+          "Name": "?OnPrintExtra@CVistaRip@@UEAAXPEAVTRDC@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2190,
+          "Ordinal": 2190,
+          "Name": "?OnFilePrintPreview@CVistaRip@@MEAAXXZ",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2560,
+          "Ordinal": 2560,
+          "Name": "?PreCreateWindow@CVistaRip@@UEAAHAEAUtagCREATESTRUCTW@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 852,
+          "Ordinal": 852,
+          "Name": "?DoAfegirObjecte@CDocumentRip@@UEAAHPEAVTObjecte@@HH@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1472,
+          "Ordinal": 1472,
+          "Name": "?GetObjecteSeleccionat@CDocumentRip@@QEBAPEAVTObjecteRip@@H@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 851,
+          "Ordinal": 851,
+          "Name": "?DoAfegirLlistaObjectes@CDocumentRip@@UEAAHPEAVTLlistaObj@@HH@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 788,
+          "Ordinal": 788,
+          "Name": "?CrearNouObjecte@CDocumentRip@@UEBAPEAVTObjecte@@PEAVTItem@@PEAVTAtribut@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1214,
+          "Ordinal": 1214,
+          "Name": "?GetEstatObjecte@CDocumentRip@@UEBAKPEBVTObjecte@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 787,
+          "Ordinal": 787,
+          "Name": "?CrearNouAtribut@CDocumentRip@@UEBAPEAVTAtribut@@PEBVTConfigDriverRip@@PEBVCCiberRTTI@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2762,
+          "Ordinal": 2762,
+          "Name": "?SetDriver@CDocumentRip@@UEAAXPEAVTDriverRip@@H@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2750,
+          "Ordinal": 2750,
+          "Name": "?SetConfigDriver@CDocumentRip@@UEAAXPEAVTConfigDriverRip@@H@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2763,
+          "Ordinal": 2763,
+          "Name": "?SetEsquemaImpressio@CDocumentRip@@UEAAXPEB_W@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1478,
+          "Ordinal": 1478,
+          "Name": "?GetOpcions@CDocumentRip@@UEBAHPEAVTBlocOpcions@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2835,
+          "Ordinal": 2835,
+          "Name": "?SetOpcions@CDocumentRip@@UEAAHPEBVTBlocOpcions@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2912,
+          "Ordinal": 2912,
+          "Name": "?Tallar@CDocumentRip@@UEAAXPEAVTConfigDriverTall@@HH@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 997,
+          "Ordinal": 997,
+          "Name": "?ExtreureCorbesTall@CDocumentRip@@UEAAHAEAPEAVTLlista@@AEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@0AEAPEAVTPunt@@AEANAEAH1PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3327,
+          "Ordinal": 3327,
+          "Name": "?doConstruirCfgTreball@CDocumentRip@@MEAAPEAVTConfigDriverRip@@HHHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1854,
+          "Ordinal": 1854,
+          "Name": "?Imprimir@CDocumentRip@@UEAAXHH@Z",
+          "ModuleName": "cprip80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "mfc140u.dll",
+      "NumberOfEntries": 229,
+      "ImportList": [
+        {
+          "Hint": 10941,
+          "Ordinal": 10941,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12466,
+          "Ordinal": 12466,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8888,
+          "Ordinal": 8888,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8093,
+          "Ordinal": 8093,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5376,
+          "Ordinal": 5376,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12256,
+          "Ordinal": 12256,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10956,
+          "Ordinal": 10956,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10713,
+          "Ordinal": 10713,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8772,
+          "Ordinal": 8772,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5981,
+          "Ordinal": 5981,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5408,
+          "Ordinal": 5408,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2779,
+          "Ordinal": 2779,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3728,
+          "Ordinal": 3728,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2178,
+          "Ordinal": 2178,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13115,
+          "Ordinal": 13115,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11661,
+          "Ordinal": 11661,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5398,
+          "Ordinal": 5398,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8171,
+          "Ordinal": 8171,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8902,
+          "Ordinal": 8902,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10121,
+          "Ordinal": 10121,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2821,
+          "Ordinal": 2821,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12624,
+          "Ordinal": 12624,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7712,
+          "Ordinal": 7712,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3334,
+          "Ordinal": 3334,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8431,
+          "Ordinal": 8431,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5263,
+          "Ordinal": 5263,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8167,
+          "Ordinal": 8167,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8084,
+          "Ordinal": 8084,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11929,
+          "Ordinal": 11929,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10124,
+          "Ordinal": 10124,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12606,
+          "Ordinal": 12606,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12544,
+          "Ordinal": 12544,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8023,
+          "Ordinal": 8023,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5183,
+          "Ordinal": 5183,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2439,
+          "Ordinal": 2439,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12223,
+          "Ordinal": 12223,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12222,
+          "Ordinal": 12222,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7650,
+          "Ordinal": 7650,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14216,
+          "Ordinal": 14216,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9089,
+          "Ordinal": 9089,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4011,
+          "Ordinal": 4011,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2011,
+          "Ordinal": 2011,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11665,
+          "Ordinal": 11665,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14088,
+          "Ordinal": 14088,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12212,
+          "Ordinal": 12212,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7719,
+          "Ordinal": 7719,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14288,
+          "Ordinal": 14288,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6121,
+          "Ordinal": 6121,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14290,
+          "Ordinal": 14290,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6123,
+          "Ordinal": 6123,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14289,
+          "Ordinal": 14289,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6122,
+          "Ordinal": 6122,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3731,
+          "Ordinal": 3731,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5706,
+          "Ordinal": 5706,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11921,
+          "Ordinal": 11921,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7920,
+          "Ordinal": 7920,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11901,
+          "Ordinal": 11901,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13864,
+          "Ordinal": 13864,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5555,
+          "Ordinal": 5555,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5749,
+          "Ordinal": 5749,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9941,
+          "Ordinal": 9941,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2903,
+          "Ordinal": 2903,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1503,
+          "Ordinal": 1503,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1501,
+          "Ordinal": 1501,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1033,
+          "Ordinal": 1033,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 296,
+          "Ordinal": 296,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7893,
+          "Ordinal": 7893,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1641,
+          "Ordinal": 1641,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3714,
+          "Ordinal": 3714,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5744,
+          "Ordinal": 5744,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11486,
+          "Ordinal": 11486,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3811,
+          "Ordinal": 3811,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7432,
+          "Ordinal": 7432,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3098,
+          "Ordinal": 3098,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10093,
+          "Ordinal": 10093,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11184,
+          "Ordinal": 11184,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11763,
+          "Ordinal": 11763,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8928,
+          "Ordinal": 8928,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4443,
+          "Ordinal": 4443,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3723,
+          "Ordinal": 3723,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5189,
+          "Ordinal": 5189,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11484,
+          "Ordinal": 11484,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7912,
+          "Ordinal": 7912,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2767,
+          "Ordinal": 2767,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4353,
+          "Ordinal": 4353,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2510,
+          "Ordinal": 2510,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5726,
+          "Ordinal": 5726,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13358,
+          "Ordinal": 13358,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5727,
+          "Ordinal": 5727,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13360,
+          "Ordinal": 13360,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13351,
+          "Ordinal": 13351,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5722,
+          "Ordinal": 5722,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5917,
+          "Ordinal": 5917,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4873,
+          "Ordinal": 4873,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4872,
+          "Ordinal": 4872,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3081,
+          "Ordinal": 3081,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6002,
+          "Ordinal": 6002,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13401,
+          "Ordinal": 13401,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3212,
+          "Ordinal": 3212,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3209,
+          "Ordinal": 3209,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9946,
+          "Ordinal": 9946,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2698,
+          "Ordinal": 2698,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14360,
+          "Ordinal": 14360,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9976,
+          "Ordinal": 9976,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9978,
+          "Ordinal": 9978,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9977,
+          "Ordinal": 9977,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9975,
+          "Ordinal": 9975,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9979,
+          "Ordinal": 9979,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5451,
+          "Ordinal": 5451,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11414,
+          "Ordinal": 11414,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11415,
+          "Ordinal": 11415,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8830,
+          "Ordinal": 8830,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11625,
+          "Ordinal": 11625,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14209,
+          "Ordinal": 14209,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8656,
+          "Ordinal": 8656,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6729,
+          "Ordinal": 6729,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10691,
+          "Ordinal": 10691,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3173,
+          "Ordinal": 3173,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13513,
+          "Ordinal": 13513,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11944,
+          "Ordinal": 11944,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11940,
+          "Ordinal": 11940,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1700,
+          "Ordinal": 1700,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1722,
+          "Ordinal": 1722,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1748,
+          "Ordinal": 1748,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1734,
+          "Ordinal": 1734,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1755,
+          "Ordinal": 1755,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4776,
+          "Ordinal": 4776,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4843,
+          "Ordinal": 4843,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4788,
+          "Ordinal": 4788,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4806,
+          "Ordinal": 4806,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4800,
+          "Ordinal": 4800,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4794,
+          "Ordinal": 4794,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4853,
+          "Ordinal": 4853,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4837,
+          "Ordinal": 4837,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4782,
+          "Ordinal": 4782,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4859,
+          "Ordinal": 4859,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4814,
+          "Ordinal": 4814,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4752,
+          "Ordinal": 4752,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4767,
+          "Ordinal": 4767,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13023,
+          "Ordinal": 13023,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2511,
+          "Ordinal": 2511,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12100,
+          "Ordinal": 12100,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12341,
+          "Ordinal": 12341,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4549,
+          "Ordinal": 4549,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9175,
+          "Ordinal": 9175,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11775,
+          "Ordinal": 11775,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3947,
+          "Ordinal": 3947,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5196,
+          "Ordinal": 5196,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5188,
+          "Ordinal": 5188,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10122,
+          "Ordinal": 10122,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9942,
+          "Ordinal": 9942,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10411,
+          "Ordinal": 10411,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10827,
+          "Ordinal": 10827,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10828,
+          "Ordinal": 10828,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9054,
+          "Ordinal": 9054,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11432,
+          "Ordinal": 11432,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9670,
+          "Ordinal": 9670,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5557,
+          "Ordinal": 5557,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3812,
+          "Ordinal": 3812,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5723,
+          "Ordinal": 5723,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13354,
+          "Ordinal": 13354,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8947,
+          "Ordinal": 8947,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3718,
+          "Ordinal": 3718,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7913,
+          "Ordinal": 7913,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4828,
+          "Ordinal": 4828,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4360,
+          "Ordinal": 4360,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5582,
+          "Ordinal": 5582,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9384,
+          "Ordinal": 9384,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4352,
+          "Ordinal": 4352,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2967,
+          "Ordinal": 2967,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14211,
+          "Ordinal": 14211,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7651,
+          "Ordinal": 7651,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14217,
+          "Ordinal": 14217,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6631,
+          "Ordinal": 6631,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11406,
+          "Ordinal": 11406,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2629,
+          "Ordinal": 2629,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3278,
+          "Ordinal": 3278,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3279,
+          "Ordinal": 3279,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3172,
+          "Ordinal": 3172,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11850,
+          "Ordinal": 11850,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5080,
+          "Ordinal": 5080,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5363,
+          "Ordinal": 5363,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5552,
+          "Ordinal": 5552,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9041,
+          "Ordinal": 9041,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5339,
+          "Ordinal": 5339,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5083,
+          "Ordinal": 5083,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5229,
+          "Ordinal": 5229,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5062,
+          "Ordinal": 5062,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7460,
+          "Ordinal": 7460,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7461,
+          "Ordinal": 7461,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7450,
+          "Ordinal": 7450,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5227,
+          "Ordinal": 5227,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7922,
+          "Ordinal": 7922,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1491,
+          "Ordinal": 1491,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1489,
+          "Ordinal": 1489,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7395,
+          "Ordinal": 7395,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8003,
+          "Ordinal": 8003,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10965,
+          "Ordinal": 10965,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10968,
+          "Ordinal": 10968,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9200,
+          "Ordinal": 9200,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9215,
+          "Ordinal": 9215,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9205,
+          "Ordinal": 9205,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9677,
+          "Ordinal": 9677,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9682,
+          "Ordinal": 9682,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9217,
+          "Ordinal": 9217,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8614,
+          "Ordinal": 8614,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8604,
+          "Ordinal": 8604,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9739,
+          "Ordinal": 9739,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2628,
+          "Ordinal": 2628,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2212,
+          "Ordinal": 2212,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3715,
+          "Ordinal": 3715,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13359,
+          "Ordinal": 13359,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13361,
+          "Ordinal": 13361,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4874,
+          "Ordinal": 4874,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3725,
+          "Ordinal": 3725,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11493,
+          "Ordinal": 11493,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3185,
+          "Ordinal": 3185,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10067,
+          "Ordinal": 10067,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5743,
+          "Ordinal": 5743,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1766,
+          "Ordinal": 1766,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9167,
+          "Ordinal": 9167,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10074,
+          "Ordinal": 10074,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1149,
+          "Ordinal": 1149,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 3090,
+          "Ordinal": 3090,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 528,
+          "Ordinal": 528,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8521,
+          "Ordinal": 8521,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6630,
+          "Ordinal": 6630,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11933,
+          "Ordinal": 11933,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2370,
+          "Ordinal": 2370,
+          "Name": "",
+          "ModuleName": "mfc140u.dll",
+          "ImportByOrdinal": true,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "KERNEL32.dll",
+      "NumberOfEntries": 17,
+      "ImportList": [
+        {
+          "Hint": 1099,
+          "Ordinal": 1099,
+          "Name": "OutputDebugStringW",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 944,
+          "Ordinal": 944,
+          "Name": "IsDebuggerPresent",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 677,
+          "Ordinal": 677,
+          "Name": "GetModuleHandleW",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 769,
+          "Ordinal": 769,
+          "Name": "GetStartupInfoW",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1464,
+          "Ordinal": 1464,
+          "Name": "SetUnhandledExceptionFilter",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 922,
+          "Ordinal": 922,
+          "Name": "InitializeSListHead",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 794,
+          "Ordinal": 794,
+          "Name": "GetSystemTimeAsFileTime",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 582,
+          "Ordinal": 582,
+          "Name": "GetCurrentThreadId",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 578,
+          "Ordinal": 578,
+          "Name": "GetCurrentProcessId",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1153,
+          "Ordinal": 1153,
+          "Name": "QueryPerformanceCounter",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1482,
+          "Ordinal": 1482,
+          "Name": "SleepConditionVariableSRW",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1581,
+          "Ordinal": 1581,
+          "Name": "WakeAllConditionVariable",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 0,
+          "Ordinal": 0,
+          "Name": "AcquireSRWLockExclusive",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1258,
+          "Ordinal": 1258,
+          "Name": "ReleaseSRWLockExclusive",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 303,
+          "Ordinal": 303,
+          "Name": "DeleteCriticalSection",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 919,
+          "Ordinal": 919,
+          "Name": "InitializeCriticalSectionEx",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 653,
+          "Ordinal": 653,
+          "Name": "GetLastError",
+          "ModuleName": "KERNEL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "USER32.dll",
+      "NumberOfEntries": 3,
+      "ImportList": [
+        {
+          "Hint": 244,
+          "Ordinal": 244,
+          "Name": "EnableWindow",
+          "ModuleName": "USER32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1004,
+          "Ordinal": 1004,
+          "Name": "UpdateWindow",
+          "ModuleName": "USER32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 560,
+          "Ordinal": 560,
+          "Name": "InvalidateRect",
+          "ModuleName": "USER32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "SHELL32.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 37,
+          "Ordinal": 37,
+          "Name": "DragAcceptFiles",
+          "ModuleName": "SHELL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "COMCTL32.dll",
+      "NumberOfEntries": 2,
+      "ImportList": [
+        {
+          "Hint": 99,
+          "Ordinal": 99,
+          "Name": "ImageList_GetIcon",
+          "ModuleName": "COMCTL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 124,
+          "Ordinal": 124,
+          "Name": "InitCommonControlsEx",
+          "ModuleName": "COMCTL32.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "lbmultilang.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 2,
+          "Ordinal": 2,
+          "Name": "?lbmultilangGetCurLanguage@@YA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@XZ",
+          "ModuleName": "lbmultilang.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "BCGWRAPPER.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 7,
+          "Ordinal": 7,
+          "Name": "?bcgResetScaleFactor@@YAXXZ",
+          "ModuleName": "BCGWRAPPER.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "BCGCBPRO3730u145.dll",
+      "NumberOfEntries": 130,
+      "ImportList": [
+        {
+          "Hint": 21783,
+          "Ordinal": 21783,
+          "Name": "?OnClosingMainFrame@CBCGPWorkspace@@MEAAXPEAVCBCGPFrameImpl@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21786,
+          "Ordinal": 21786,
+          "Name": "?OnCmdMsg@CBCGPMDIFrameWnd@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 33137,
+          "Ordinal": 33137,
+          "Name": "?WinHelpW@CBCGPMDIFrameWnd@@UEAAX_KI@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 17427,
+          "Ordinal": 17427,
+          "Name": "?HtmlHelpW@CBCGPMDIFrameWnd@@MEAAX_KI@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21810,
+          "Ordinal": 21810,
+          "Name": "?OnCommand@CBCGPMDIFrameWnd@@MEAAH_K_J@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27820,
+          "Ordinal": 27820,
+          "Name": "?PreTranslateMessage@CBCGPMDIFrameWnd@@UEAAHPEAUtagMSG@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 33157,
+          "Ordinal": 33157,
+          "Name": "?WindowProc@CBCGPMDIFrameWnd@@MEAA_JI_K_J@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20270,
+          "Ordinal": 20270,
+          "Name": "?LoadFrame@CBCGPMDIFrameWnd@@UEAAHIKPEAVCWnd@@PEAUCCreateContext@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13183,
+          "Ordinal": 13183,
+          "Name": "?GetMessageString@CBCGPMDIFrameWnd@@UEBAXIAEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28210,
+          "Ordinal": 28210,
+          "Name": "?RecalcLayout@CBCGPMDIFrameWnd@@UEAAXH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20632,
+          "Ordinal": 20632,
+          "Name": "?NegotiateBorderSpace@CBCGPMDIFrameWnd@@UEAAHIPEAUtagRECT@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21991,
+          "Ordinal": 21991,
+          "Name": "?OnCreateClient@CBCGPMDIFrameWnd@@MEAAHPEAUtagCREATESTRUCTW@@PEAUCCreateContext@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27396,
+          "Ordinal": 27396,
+          "Name": "?OnUpdateFrameMenu@CBCGPMDIFrameWnd@@UEAAXPEAUHMENU__@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 17008,
+          "Ordinal": 17008,
+          "Name": "?GetWindowMenuPopup@CBCGPMDIFrameWnd@@MEAAPEAUHMENU__@@PEAU2@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5098,
+          "Ordinal": 5098,
+          "Name": "?AdjustDockingLayout@CBCGPMDIFrameWnd@@UEAAXPEAX@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25763,
+          "Ordinal": 25763,
+          "Name": "?OnMoveMiniFrame@CBCGPMDIFrameWnd@@UEAAHPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27011,
+          "Ordinal": 27011,
+          "Name": "?OnShowMDITabContextMenu@CBCGPMDIFrameWnd@@UEAAHVCPoint@@KH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7263,
+          "Ordinal": 7263,
+          "Name": "?CreateMDITabGroup@CBCGPMDIFrameWnd@@UEBAPEAVCBCGPTabWnd@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13311,
+          "Ordinal": 13311,
+          "Name": "?GetNavigatorViewsList@CBCGPMDIFrameWnd@@UEAAXAEAV?$CList@UCBCGPWindowsNavigatorItem@@AEBU1@@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20797,
+          "Ordinal": 20797,
+          "Name": "?OnActivateViewFromNavigator@CBCGPMDIFrameWnd@@UEAAXPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7944,
+          "Ordinal": 7944,
+          "Name": "?DetachMDIChild@CBCGPMDIFrameWnd@@UEAAPEAV1@PEAVCBCGPMDIChildWnd@@VCRect@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5400,
+          "Ordinal": 5400,
+          "Name": "?AttachMDIChild@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPMDIChildWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24874,
+          "Ordinal": 24874,
+          "Name": "?OnGetMDITabCustomToolTip@CBCGPMDIFrameWnd@@UEBAHPEAVCWnd@@HAEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@1@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21702,
+          "Ordinal": 21702,
+          "Name": "?OnClickMDINewTab@CBCGPMDIFrameWnd@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6680,
+          "Ordinal": 6680,
+          "Name": "?ControlBarToTabbedDocument@CBCGPMDIFrameWnd@@UEAAPEAVCBCGPMDIChildWnd@@PEAVCBCGPDockingControlBar@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 32709,
+          "Ordinal": 32709,
+          "Name": "?TabbedDocumentToControlBar@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPMDIChildWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6080,
+          "Ordinal": 6080,
+          "Name": "?CanConvertControlBarToMDIChild@CBCGPMDIFrameWnd@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11799,
+          "Ordinal": 11799,
+          "Name": "?GetFrameCaptionMDITabsTitle@CBCGPMDIFrameWnd@@UEBA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@PEAV1@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12769,
+          "Ordinal": 12769,
+          "Name": "?GetMDITabColor@CBCGPMDIFrameWnd@@UEBAKPEBVCBCGPBaseTabWnd@@HPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26859,
+          "Ordinal": 26859,
+          "Name": "?OnSetMenu@CBCGPMDIFrameWnd@@MEAAHPEAUHMENU__@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25498,
+          "Ordinal": 25498,
+          "Name": "?OnMDIClientAreaStyleChanging@CBCGPMDIFrameWnd@@MEAAXHPEAUtagSTYLESTRUCT@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27002,
+          "Ordinal": 27002,
+          "Name": "?OnShowCustomizePane@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPPopupMenu@@I@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21777,
+          "Ordinal": 21777,
+          "Name": "?OnClosePopupMenu@CBCGPMDIFrameWnd@@UEAAXPEAVCBCGPPopupMenu@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 23197,
+          "Ordinal": 23197,
+          "Name": "?OnDrawMenuImage@CBCGPMDIFrameWnd@@UEAAHPEAVCDC@@PEBVCBCGPToolbarMenuButton@@AEBVCRect@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25511,
+          "Ordinal": 25511,
+          "Name": "?OnMenuButtonToolHitTest@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPToolbarButton@@PEAUtagTOOLINFOW@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 22821,
+          "Ordinal": 22821,
+          "Name": "?OnDrawCommandCustomNotificationBadge@CBCGPMDIFrameWnd@@UEAAXPEAVCDC@@AEBVCRect@@AEBUCBCGPCommandItemCustomBadge@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 10621,
+          "Ordinal": 10621,
+          "Name": "?GetCommandCustomNotificationBadgeSize@CBCGPMDIFrameWnd@@UEAA?AVCSize@@AEBUCBCGPCommandItemCustomBadge@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 16657,
+          "Ordinal": 16657,
+          "Name": "?GetToolbarButtonToolTipText@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPToolbarButton@@AEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26148,
+          "Ordinal": 26148,
+          "Name": "?OnParentFrameChanged@CBCGPMDIChildWnd@@MEAAXPEAVCBCGPMDIFrameWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6139,
+          "Ordinal": 6139,
+          "Name": "?CanShowOnTaskBarTabs@CBCGPMDIChildWnd@@MEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 15634,
+          "Ordinal": 15634,
+          "Name": "?GetTaskbarThumbnailClipRect@CBCGPMDIChildWnd@@MEBA?AVCRect@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 33050,
+          "Ordinal": 33050,
+          "Name": "?UpdateTaskbarTabIcon@CBCGPMDIChildWnd@@MEAAXPEAUHICON__@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 31924,
+          "Ordinal": 31924,
+          "Name": "?SetTaskbarThumbnailClipRect@CBCGPMDIChildWnd@@MEAAHVCRect@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 15633,
+          "Ordinal": 15633,
+          "Name": "?GetTaskbarPreviewWnd@CBCGPMDIChildWnd@@MEAAPEAVCWnd@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26240,
+          "Ordinal": 26240,
+          "Name": "?OnPressTaskbarThmbnailCloseButton@CBCGPMDIChildWnd@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27240,
+          "Ordinal": 27240,
+          "Name": "?OnTaskbarTabThumbnailMouseActivate@CBCGPMDIChildWnd@@MEAAHPEAVCWnd@@II@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27239,
+          "Ordinal": 27239,
+          "Name": "?OnTaskbarTabThumbnailActivate@CBCGPMDIChildWnd@@MEAAXIPEAVCWnd@@H@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4561,
+          "Ordinal": 4561,
+          "Name": "?ActivateTopLevelFrame@CBCGPMDIChildWnd@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24860,
+          "Ordinal": 24860,
+          "Name": "?OnGetIconicLivePreviewBitmap@CBCGPMDIChildWnd@@MEAAPEAUHBITMAP__@@HAEAVCPoint@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24861,
+          "Ordinal": 24861,
+          "Name": "?OnGetIconicThumbnail@CBCGPMDIChildWnd@@MEAAPEAUHBITMAP__@@HH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20185,
+          "Ordinal": 20185,
+          "Name": "?IsWsCaptionStyle@CBCGPMDIChildWnd@@UEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 32858,
+          "Ordinal": 32858,
+          "Name": "?UnregisterTaskbarTab@CBCGPMDIChildWnd@@UEAAXH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28341,
+          "Ordinal": 28341,
+          "Name": "?RegisterTaskbarTab@CBCGPMDIChildWnd@@UEAAXPEAV1@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5075,
+          "Ordinal": 5075,
+          "Name": "?AdjustClientArea@CBCGPMDIChildWnd@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21780,
+          "Ordinal": 21780,
+          "Name": "?OnCloseRibbonBackstageView@CBCGPMDIChildWnd@@UEAAXPEAVCBCGPMDIFrameWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6013,
+          "Ordinal": 6013,
+          "Name": "?CanBeDetached@CBCGPMDIChildWnd@@UEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 13559,
+          "Ordinal": 13559,
+          "Name": "?GetPaneInfo@CBCGPMDIChildWnd@@UEAAXAEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@0AEAPEAUHICON__@@AEAH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11332,
+          "Ordinal": 11332,
+          "Name": "?GetDocumentName@CBCGPMDIChildWnd@@UEAAPEB_WPEAPEAVCObject@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 19445,
+          "Ordinal": 19445,
+          "Name": "?IsReadOnly@CBCGPMDIChildWnd@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6140,
+          "Ordinal": 6140,
+          "Name": "?CanShowOnWindowsList@CBCGPMDIChildWnd@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6138,
+          "Ordinal": 6138,
+          "Name": "?CanShowOnMDITabs@CBCGPMDIChildWnd@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 19700,
+          "Ordinal": 19700,
+          "Name": "?IsSetMDITabNameToWindowName@CBCGPMDIChildWnd@@UEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12773,
+          "Ordinal": 12773,
+          "Name": "?GetMDITabTextColor@CBCGPMDIChildWnd@@UEBAKXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12764,
+          "Ordinal": 12764,
+          "Name": "?GetMDITabBkColor@CBCGPMDIChildWnd@@UEBAKXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11803,
+          "Ordinal": 11803,
+          "Name": "?GetFrameIcon@CBCGPMDIChildWnd@@UEBAPEAUHICON__@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 11812,
+          "Ordinal": 11812,
+          "Name": "?GetFrameText@CBCGPMDIChildWnd@@UEBA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 16656,
+          "Ordinal": 16656,
+          "Name": "?GetToolbarButtonToolTipText@CBCGPMDIChildWnd@@UEAAHPEAVCBCGPToolbarButton@@AEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25762,
+          "Ordinal": 25762,
+          "Name": "?OnMoveMiniFrame@CBCGPMDIChildWnd@@UEAAHPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27398,
+          "Ordinal": 27398,
+          "Name": "?OnUpdateFrameTitle@CBCGPMDIChildWnd@@UEAAXH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26889,
+          "Ordinal": 26889,
+          "Name": "?OnSetPreviewMode@CBCGPMDIChildWnd@@UEAAXHPEAUCPrintPreviewState@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20269,
+          "Ordinal": 20269,
+          "Name": "?LoadFrame@CBCGPMDIChildWnd@@UEAAHIKPEAVCWnd@@PEAUCCreateContext@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27819,
+          "Ordinal": 27819,
+          "Name": "?PreTranslateMessage@CBCGPMDIChildWnd@@UEAAHPEAUtagMSG@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21785,
+          "Ordinal": 21785,
+          "Name": "?OnCmdMsg@CBCGPMDIChildWnd@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 16261,
+          "Ordinal": 16261,
+          "Name": "?GetThisClass@CBCGPUserTool@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9209,
+          "Ordinal": 9209,
+          "Name": "?EnableUserTools@CBCGPWorkspace@@QEAAHIIIPEAUCRuntimeClass@@II@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28369,
+          "Ordinal": 28369,
+          "Name": "?ReloadWindowPlacement@CBCGPWorkspace@@MEAAHPEAVCFrameWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 32622,
+          "Ordinal": 32622,
+          "Name": "?StoreWindowPlacement@CBCGPWorkspace@@MEAAHAEBVCRect@@HH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20408,
+          "Ordinal": 20408,
+          "Name": "?LoadWindowPlacement@CBCGPWorkspace@@MEAAHAEAVCRect@@AEAH1@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28926,
+          "Ordinal": 28926,
+          "Name": "?SaveCustomState@CBCGPWorkspace@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27730,
+          "Ordinal": 27730,
+          "Name": "?PreSaveState@CBCGPWinApp@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24140,
+          "Ordinal": 24140,
+          "Name": "?OnEraseMDIClientBackground@CBCGPMDIFrameWnd@@UEAAHPEAVCDC@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27132,
+          "Ordinal": 27132,
+          "Name": "?OnSizeMDIClient@CBCGPMDIFrameWnd@@UEAAXAEBVCRect@@0@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27242,
+          "Ordinal": 27242,
+          "Name": "?OnTearOffMenu@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPPopupMenu@@PEAVCBCGPControlBar@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26995,
+          "Ordinal": 26995,
+          "Name": "?OnShowControlBars@CBCGPMDIFrameWnd@@UEAAHH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20260,
+          "Ordinal": 20260,
+          "Name": "?LoadCustomState@CBCGPWorkspace@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27727,
+          "Ordinal": 27727,
+          "Name": "?PreLoadState@CBCGPWorkspace@@MEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21771,
+          "Ordinal": 21771,
+          "Name": "?OnCloseMiniFrame@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPMiniFrameWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 26633,
+          "Ordinal": 26633,
+          "Name": "?OnSelectSkin@CBCGPWorkspace@@UEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21053,
+          "Ordinal": 21053,
+          "Name": "?OnBCGPIdle@CBCGPWorkspace@@UEAAHPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21024,
+          "Ordinal": 21024,
+          "Name": "?OnAppContextHelp@CBCGPWorkspace@@UEAAXPEAVCWnd@@QEBK@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14073,
+          "Ordinal": 14073,
+          "Name": "?GetRegSectionPath@CBCGPWorkspace@@UEAA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@PEB_W@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 23946,
+          "Ordinal": 23946,
+          "Name": "?OnEditCtrlContextMenu@CBCGPWorkspace@@UEAAHPEAVCBCGPEdit@@AEBVCPoint@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 32435,
+          "Ordinal": 32435,
+          "Name": "?ShowPopupMenu@CBCGPWorkspace@@UEAAHIAEBVCPoint@@PEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27491,
+          "Ordinal": 27491,
+          "Name": "?OnViewDoubleClick@CBCGPWorkspace@@UEAAHPEAVCWnd@@H@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28990,
+          "Ordinal": 28990,
+          "Name": "?SaveState@CBCGPWorkspace@@UEAAHPEB_WPEAVCBCGPFrameImpl@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 6231,
+          "Ordinal": 6231,
+          "Name": "?CleanState@CBCGPWorkspace@@UEAAHPEB_W@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20378,
+          "Ordinal": 20378,
+          "Name": "?LoadState@CBCGPWinApp@@UEAAHPEB_WPEAVCBCGPFrameImpl@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20929,
+          "Ordinal": 20929,
+          "Name": "?OnAfterDownloadSkins@CBCGPWorkspace@@UEAAXAEBV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7193,
+          "Ordinal": 7193,
+          "Name": "?CreateFileDialog@CBCGPWinApp@@MEAAPEAVCBCGPFileDialogEx@@HKPEAUCBCGPFileDialogOptions@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21173,
+          "Ordinal": 21173,
+          "Name": "?OnBeforeCreateCustomizationDlg@CBCGPWinApp@@MEAAXPEAVCBCGPToolbarCustomize@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 22067,
+          "Ordinal": 22067,
+          "Name": "?OnCustomizeToolBars@CBCGPWinApp@@MEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20905,
+          "Ordinal": 20905,
+          "Name": "?OnAfterChangeVisualTheme@CBCGPWinApp@@MEAAXPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21168,
+          "Ordinal": 21168,
+          "Name": "?OnBeforeChangeVisualTheme@CBCGPWinApp@@MEAAXAEAUCBCGPAppOptions@@PEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20391,
+          "Ordinal": 20391,
+          "Name": "?LoadSystemLibrary@CBCGPWinApp@@UEAAPEAUHINSTANCE__@@PEB_W@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14004,
+          "Ordinal": 14004,
+          "Name": "?GetRecentFileDisplayName@CBCGPWinApp@@UEBAHAEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@HPEB_WHH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14006,
+          "Ordinal": 14006,
+          "Name": "?GetRecentFilePath@CBCGPWinApp@@UEBA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@H@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 14007,
+          "Ordinal": 14007,
+          "Name": "?GetRecentFilesCount@CBCGPWinApp@@UEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8169,
+          "Ordinal": 8169,
+          "Name": "?DoMessageBox@CBCGPWinApp@@UEAAHPEB_WII@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 17491,
+          "Ordinal": 17491,
+          "Name": "?InitApplication@CBCGPWinApp@@UEAAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21793,
+          "Ordinal": 21793,
+          "Name": "?OnCmdMsg@CBCGPWinApp@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24317,
+          "Ordinal": 24317,
+          "Name": "?OnFillCompactScrollBar@CBCGPInternalScrollBarWrapper@@MEAAHPEAVCDC@@VCRect@@HAEAK@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 18922,
+          "Ordinal": 18922,
+          "Name": "?IsInternalScrollBarNcPaint@CBCGPInternalScrollBarWrapper@@MEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 18928,
+          "Ordinal": 18928,
+          "Name": "?IsInternalScrollBarThemed@CBCGPInternalScrollBarWrapper@@MEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1461,
+          "Ordinal": 1461,
+          "Name": "??0CBCGPToolBar@@QEAA@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 2455,
+          "Ordinal": 2455,
+          "Name": "??1CBCGPToolBar@@UEAA@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8314,
+          "Ordinal": 8314,
+          "Name": "?DockControlBarLeftOf@CBCGPMDIFrameWnd@@QEAAHPEAVCBCGPControlBar@@0@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 9004,
+          "Ordinal": 9004,
+          "Name": "?EnableMDITabs@CBCGPMDIFrameWnd@@QEAAXHHW4Location@CBCGPBaseTabWnd@@HW4Style@CBCGPTabWnd@@HH@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21841,
+          "Ordinal": 21841,
+          "Name": "?OnContextHelp@CBCGPMDIFrameWnd@@IEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12286,
+          "Ordinal": 12286,
+          "Name": "?GetInPlaceActiveItem@CBCGPMDIFrameWnd@@MEAAPEAVCOleClientItem@@XZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28053,
+          "Ordinal": 28053,
+          "Name": "?QueryElements@CBCGPMDIFrameWnd@@UEBAXAEBVCStringArray@@AEAV?$CArray@PEAVCBCGPBaseRibbonElement@@PEAV1@@@H@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 12917,
+          "Ordinal": 12917,
+          "Name": "?GetMenuItemAccTestingName@CBCGPMDIFrameWnd@@UEBAHPEBVCBCGPToolbarMenuButton@@AEAV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20186,
+          "Ordinal": 20186,
+          "Name": "?IsWsCaptionStyle@CBCGPMDIFrameWnd@@UEBAHXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21446,
+          "Ordinal": 21446,
+          "Name": "?OnCancelWndCapture@CBCGPMDIFrameWnd@@UEAAXPEAVCWnd@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7282,
+          "Ordinal": 7282,
+          "Name": "?CreateNewWindow@CBCGPMDIFrameWnd@@UEAAPEAVCBCGPMDIChildWnd@@PEB_WPEAVCObject@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 7162,
+          "Ordinal": 7162,
+          "Name": "?CreateDocumentWindow@CBCGPMDIFrameWnd@@UEAAPEAVCBCGPMDIChildWnd@@PEB_WPEAVCObject@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28943,
+          "Ordinal": 28943,
+          "Name": "?SaveMDIState@CBCGPMDIFrameWnd@@UEAAHPEB_W@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 20333,
+          "Ordinal": 20333,
+          "Name": "?LoadMDIState@CBCGPMDIFrameWnd@@UEAAHPEB_W@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24921,
+          "Ordinal": 24921,
+          "Name": "?OnGetRecentFileIcon@CBCGPMDIFrameWnd@@UEBAPEAUHICON__@@PEAVCBCGPRecentFilesListBox@@AEBV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@H@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21764,
+          "Ordinal": 21764,
+          "Name": "?OnCloseDockingBar@CBCGPMDIFrameWnd@@UEAAHPEAVCBCGPDockingControlBar@@@Z",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 5076,
+          "Ordinal": 5076,
+          "Name": "?AdjustClientArea@CBCGPMDIFrameWnd@@UEAAXXZ",
+          "ModuleName": "BCGCBPRO3730u145.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "gslib63.dll",
+      "NumberOfEntries": 18,
+      "ImportList": [
+        {
+          "Hint": 902,
+          "Ordinal": 902,
+          "Name": "?EsBuit@TItem@@UEBAHXZ",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 857,
+          "Ordinal": 857,
+          "Name": "?Duplicar@TItem@@UEBAPEAV1@XZ",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 953,
+          "Ordinal": 953,
+          "Name": "?Fusionar@TLlista@@UEAAHPEAV1@H@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 798,
+          "Ordinal": 798,
+          "Name": "?Concatenar@TLlista@@UEAAHPEBV1@H@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1229,
+          "Ordinal": 1229,
+          "Name": "?Ordenar@TLlista@@UEAAHP6AHPEBVTItem@@0_J@Z1PEAVTIndicadorEstat@@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1178,
+          "Ordinal": 1178,
+          "Name": "?Invertir@TLlista@@UEAAHXZ",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1454,
+          "Ordinal": 1454,
+          "Name": "?Treure@TLlista@@UEAAPEAVTItem@@H@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 867,
+          "Ordinal": 867,
+          "Name": "?Eliminar@TLlista@@UEAAHH@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 762,
+          "Ordinal": 762,
+          "Name": "?Canviar@TLlista@@UEAAPEAVTItem@@PEAV2@H@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1198,
+          "Ordinal": 1198,
+          "Name": "?Llegir@TItem@@UEAAHPEAU_iobuf@@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1144,
+          "Ordinal": 1144,
+          "Name": "?Guardar@TItem@@UEBAHPEAU_iobuf@@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 779,
+          "Ordinal": 779,
+          "Name": "?Comparar@TItem@@UEBAHPEBV1@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1147,
+          "Ordinal": 1147,
+          "Name": "?Iguals@TItem@@UEBAHPEBV1@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 903,
+          "Ordinal": 903,
+          "Name": "?EsBuit@TLlista@@UEBAHXZ",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 859,
+          "Ordinal": 859,
+          "Name": "?Duplicar@TLlista@@UEBAPEAVTItem@@XZ",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1166,
+          "Ordinal": 1166,
+          "Name": "?Insertar@TLlista@@UEAAHPEAVTItem@@H@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 641,
+          "Ordinal": 641,
+          "Name": "?Afegir@TLlista@@UEAAHPEAVTItem@@@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 912,
+          "Ordinal": 912,
+          "Name": "?EsTipus@TItem@@QEBAHH@Z",
+          "ModuleName": "gslib63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "gslibctrl63.dll",
+      "NumberOfEntries": 5,
+      "ImportList": [
+        {
+          "Hint": 962,
+          "Ordinal": 962,
+          "Name": "?InternalSB_OnThumbTrack@?$TBCGPInternalScrollBarWrapperWnd@VCView@@@@MEAAHHH@Z",
+          "ModuleName": "gslibctrl63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 960,
+          "Ordinal": 960,
+          "Name": "?InternalSB_ControlWindowProc@?$TBCGPInternalScrollBarWrapperWnd@VCView@@@@MEAA_JI_K_J@Z",
+          "ModuleName": "gslibctrl63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1637,
+          "Ordinal": 1637,
+          "Name": "?WindowProc@?$TBCGPInternalScrollBarWrapperWnd@VCView@@@@MEAA_JI_K_J@Z",
+          "ModuleName": "gslibctrl63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1323,
+          "Ordinal": 1323,
+          "Name": "?PreSubclassWindow@?$TBCGPInternalScrollBarWrapperWnd@VCView@@@@MEAAXXZ",
+          "ModuleName": "gslibctrl63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 961,
+          "Ordinal": 961,
+          "Name": "?InternalSB_OnMessageRedraw@?$TBCGPInternalScrollBarWrapperWnd@VCView@@@@MEAAHI_K_J@Z",
+          "ModuleName": "gslibctrl63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "gsedobj63.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 299,
+          "Ordinal": 299,
+          "Name": "?GetThisClass@CSolapaAliniar@@SAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "gsedobj63.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "cpfwkdtg80.dll",
+      "NumberOfEntries": 5,
+      "ImportList": [
+        {
+          "Hint": 10,
+          "Ordinal": 10,
+          "Name": "??1CPluginDTG@@UEAA@XZ",
+          "ModuleName": "cpfwkdtg80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 4,
+          "Ordinal": 4,
+          "Name": "??0CPluginDTG@@QEAA@PEAVCCPrintApp@@@Z",
+          "ModuleName": "cpfwkdtg80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25,
+          "Ordinal": 25,
+          "Name": "?GetClassDoc@CPluginDTG@@UEBAPEAUCRuntimeClass@@I@Z",
+          "ModuleName": "cpfwkdtg80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 36,
+          "Ordinal": 36,
+          "Name": "?GetRuntimeClass@CPluginDTG@@UEBAPEAUCRuntimeClass@@XZ",
+          "ModuleName": "cpfwkdtg80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 49,
+          "Ordinal": 49,
+          "Name": "?Init@CPluginDTG@@UEAAHPEAVTIndicadorEstat@@@Z",
+          "ModuleName": "cpfwkdtg80.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "VCRUNTIME140_1.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 0,
+          "Ordinal": 0,
+          "Name": "__CxxFrameHandler4",
+          "ModuleName": "VCRUNTIME140_1.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "VCRUNTIME140.dll",
+      "NumberOfEntries": 7,
+      "ImportList": [
+        {
+          "Hint": 35,
+          "Ordinal": 35,
+          "Name": "__std_terminate",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 54,
+          "Ordinal": 54,
+          "Name": "_purecall",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 60,
+          "Ordinal": 60,
+          "Name": "memcpy",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 62,
+          "Ordinal": 62,
+          "Name": "memset",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 8,
+          "Ordinal": 8,
+          "Name": "__C_specific_handler",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 27,
+          "Ordinal": 27,
+          "Name": "__current_exception",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 28,
+          "Ordinal": 28,
+          "Name": "__current_exception_context",
+          "ModuleName": "VCRUNTIME140.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "api-ms-win-crt-heap-l1-1-0.dll",
+      "NumberOfEntries": 2,
+      "ImportList": [
+        {
+          "Hint": 22,
+          "Ordinal": 22,
+          "Name": "_set_new_mode",
+          "ModuleName": "api-ms-win-crt-heap-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 24,
+          "Ordinal": 24,
+          "Name": "free",
+          "ModuleName": "api-ms-win-crt-heap-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "api-ms-win-crt-math-l1-1-0.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 9,
+          "Ordinal": 9,
+          "Name": "__setusermatherr",
+          "ModuleName": "api-ms-win-crt-math-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "NumberOfEntries": 16,
+      "ImportList": [
+        {
+          "Hint": 52,
+          "Ordinal": 52,
+          "Name": "_initialize_onexit_table",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 60,
+          "Ordinal": 60,
+          "Name": "_register_onexit_function",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 30,
+          "Ordinal": 30,
+          "Name": "_crt_atexit",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 53,
+          "Ordinal": 53,
+          "Name": "_initialize_wide_environment",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 103,
+          "Ordinal": 103,
+          "Name": "terminate",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 25,
+          "Ordinal": 25,
+          "Name": "_configure_wide_argv",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 66,
+          "Ordinal": 66,
+          "Name": "_set_app_type",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 64,
+          "Ordinal": 64,
+          "Name": "_seh_filter_exe",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 61,
+          "Ordinal": 61,
+          "Name": "_register_thread_local_exe_atexit_callback",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 21,
+          "Ordinal": 21,
+          "Name": "_c_exit",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 22,
+          "Ordinal": 22,
+          "Name": "_cexit",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 35,
+          "Ordinal": 35,
+          "Name": "_exit",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 85,
+          "Ordinal": 85,
+          "Name": "exit",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 55,
+          "Ordinal": 55,
+          "Name": "_initterm_e",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 54,
+          "Ordinal": 54,
+          "Name": "_initterm",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 47,
+          "Ordinal": 47,
+          "Name": "_get_wide_winmain_command_line",
+          "ModuleName": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "NumberOfEntries": 2,
+      "ImportList": [
+        {
+          "Hint": 84,
+          "Ordinal": 84,
+          "Name": "_set_fmode",
+          "ModuleName": "api-ms-win-crt-stdio-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        },
+        {
+          "Hint": 1,
+          "Ordinal": 1,
+          "Name": "__p__commode",
+          "ModuleName": "api-ms-win-crt-stdio-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    },
+    {
+      "Flags": 0,
+      "Name": "api-ms-win-crt-locale-l1-1-0.dll",
+      "NumberOfEntries": 1,
+      "ImportList": [
+        {
+          "Hint": 8,
+          "Ordinal": 8,
+          "Name": "_configthreadlocale",
+          "ModuleName": "api-ms-win-crt-locale-l1-1-0.dll",
+          "ImportByOrdinal": false,
+          "DelayImport": false
+        }
+      ]
+    }
+  ]
+}
